@@ -99,7 +99,7 @@ BookClub API has three main functionalities that are related to each other:
 <li>Keeps a list of clubs. The clubs can host discussions and recommend books<\li>
 To fulfill the functionalities above, the database includes 6 inter-connected groups featuring club, book, user, discussion, review and comment.
 
-## Main concepts and relations by
+## Main concepts and relations
 ---
 <details>
 <summary>
@@ -162,7 +162,9 @@ Apart from the main concepts, there are 3 additional concepts featuring **review
 <li>A book can have many discussions</li>
 <li>A user can have comments of reviews or in discussions</li>
 
-**A diagram of the main concepts and relations are illustrated in a Entity-relationship Diagram upon which the relational database is implemented.**
+
+**A diagram of the main concepts and relations are illustrated in a Entity-relationship Diagram upon which the relational database is implemented. The Entity-relationship Diagram of BookClub API is as below:**
+
 ![Entity-relationship Diagram of BookClub API](https://github.com/joniumGit/PWP-BookClub/wiki/pic/diagram.png)
 
 ## API uses
