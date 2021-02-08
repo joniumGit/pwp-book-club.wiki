@@ -147,17 +147,22 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 All of the concepts include 3 main concepts featuring <strong>club</strong>, <strong>book</strong> and <strong>user</strong>, and additional functionalities. 
 
-<strong>The relations of the main concepts:</strong>
+<strong>The main concepts and relations:</strong>
 <li>A club can have many users and a user can join many clubs.</li>
 <li>A user can mark many books and a book can have many users who mark it.</li>
 <li>A club can publish a list of books to read, are already read and to review.</li>
 
-<strong>Apart from the main concepts, there are 3 additional concepts featuring review, discussion and comments.</strong> 
+Apart from the main concepts, there are 3 additional concepts featuring **review, discussion and comments**.
+
+**The additional concepts and relations:** 
 <li>A user can join different discussions and a discussion can show all the users</li>
-<li>A club can host many discussions and a user can join many discussion</li>
-<li>A user can have many reviews about a book. A book can have many reviews from different users and an average rating from all the reviews</li>
+<li>A club can host many discussions and a user can join many discussions</li>
+<li>A user can have many reviews about differennt books.</li>
+<li>A book can have many reviews from different users and an average rating from all the reviews</li>
 <li>A book can have many discussions</li>
 <li>A user can have comments of reviews or in discussions</li>
+
+**A diagram of the main concepts and relations are illustrated in a Entity-relationship Diagram upon which the relational database is implemented.**
 
 ## API uses
 ---
