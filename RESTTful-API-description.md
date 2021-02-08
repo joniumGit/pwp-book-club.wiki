@@ -149,12 +149,15 @@ All of the concepts include 3 main concepts featuring <strong>club</strong>, <st
 
 <strong>The relations of the main concepts:</strong>
 <li>A club can have many users and a user can join many clubs.</li>
-<li>A user can mark many books and a book can have many users to mark it.</li>
-<li>A club can recommend many books.</li>
+<li>A user can mark many books and a book can have many users who mark it.</li>
+<li>A club can publish a list of books to read, are already read and to review.</li>
 
-Apart from the main concepts, there are 3 additional concepts featuring review, discussion and comments.
-
-
+<strong>Apart from the main concepts, there are 3 additional concepts featuring review, discussion and comments.</strong> 
+<li>A user can join different discussions and a discussion can show all the users</li>
+<li>A club can host many discussions and a user can join many discussion</li>
+<li>A user can have many reviews about a book. A book can have many reviews from different users and an average rating from all the reviews</li>
+<li>A book can have many discussions</li>
+<li>A user can have comments of reviews or in discussions</li>
 
 ## API uses
 ---
