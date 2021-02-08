@@ -163,7 +163,7 @@ Apart from the main concepts, there are 3 additional concepts featuring **review
 <li>A user can have comments of reviews or in discussions</li>
 
 **A diagram of the main concepts and relations are illustrated in a Entity-relationship Diagram upon which the relational database is implemented.**
-![Entity-relationship Diagram of BookClub API](file:///Users/zuojia/Desktop/BookClub/PWP-BookClub.wiki/pic/diagram.png)
+![Entity-relationship Diagram of BookClub API](https://github.com/joniumGit/PWP-BookClub/wiki/pic/diagram.png)
 
 ## API uses
 ---
