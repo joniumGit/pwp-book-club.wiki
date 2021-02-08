@@ -146,10 +146,12 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 All of the concepts include 3 main concepts featuring <strong>club</strong>, <strong>book</strong>and <strong>user</strong>, and additional functionalities. 
-The relations of the main concepts:
-<strong><li>a club can have many users and a user can join many clubs<\li><\strong>
-a user can mark many books and a book can have many users to mark it
-a club can recommend many books. 
+
+<strong>The relations of the main concepts:<\strong>
+<li>a club can have many users and a user can join many clubs<\li>
+<li>a user can mark many books and a book can have many users to mark it<\li>
+<li>a club can recommend many books.<\li>
+
 Apart from the main concepts, there are 3 additional concepts featuring review, discussion and comments.
 
 
