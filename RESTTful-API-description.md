@@ -91,9 +91,15 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
+:pencil2: Bookclub API is a platform for readers to mark their reading activities and share opinions about a book or topic. As the process of reading becomes digitalized, BookClub API is needed by book lovers to record and express, also libraries and bookstores to promote their services. 
 
-## Main concepts and relations
+BookClub API has three main functionalities that are related to each other:
+<li>Keeps a list of users and their reviews and comments.<\li>
+<li>Keeps a list of books and the ratings accordingly<\li>
+<li>Keeps a list of clubs. The clubs can host discussions and recommend books<\li>
+To fulfill the functionalities above, the database includes 6 inter-connected groups featuring club, book, user, discussion, review and comment.
+
+## Main concepts and relations by
 ---
 <details>
 <summary>
