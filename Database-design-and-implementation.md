@@ -124,7 +124,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |id|BIGINT UNSIGNED|NOT NULL|Primary key||PRIMARY KEY|
 |username|VARCHAR(64)|NOT NULL||Is unique||
 |description|VARCHAR(256)||Description about the user|Default is NULL||
-|deleted|TINYINT(0)|NOT NULL|When a user delete his account, Bookclub will delete the account based on privacy regulatiolns|Default is 0||
+|deleted|TINYINT(0)|NOT NULL|When a user delete his account, Bookclub will delete the account according to privacy regulatiolns|Default is 0||
 |created_at|DATETIME|||Default is CURRENT_TIMESTAMP||
 |updated_at|DATETIME|||||
 
