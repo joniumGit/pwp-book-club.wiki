@@ -115,23 +115,29 @@ You can get a maximum of 2.5 points after completing this section.
 
 :pencil2: *This table might serve you as a guide*
 
+
+
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
-|user collection       |    /api/users/          |     A list of all users                 |
-|user item       |     /api/users/{user}/         |      A particular user                |
-|user comment collection|/api/users/{user}/comments/|A list of all comments of a user|
-|user book collection|/api/users/{user}/books/|A list of all the books of a user|
-|club collection|/api/clubs/|A list of all clubs|
-|club item|/api/clubs/{club}|A particular club|
-|club user collection|/api/clubs/{club}/users/|All the users of a club|
-|club discussion collection|/api/clubs/{club}/discussions/|All the discussion of a club|
-|Discussion book collection|/api/clubs/{club}/discussions/{discussion}/books/|All the books of a discussion|
-|Discussion comments collection|/api/clubs/{club}/discussions/{discussion}/comments/|All the comments of a discussion|
-|club books collection|/api/clubs/{club}/books/|All the books of the club|
-|book collection|/api/books/|A list of all books|
-|book item|/api/books/{book}|A particular book|
-|book review collection|/api/books/{book}/reviews/|All book reviews of a book|
-|book review item|/api/books/{book}/reviews/{user}/|A book review of a book by a user|
+|user collection|/api/users/|Collection of all user resources|
+|user item|/api/users/{user}|Single user resource|
+|book collection|/api/books/|Collection of all book resources|
+|book item|/api/books/{book}/|Single book resource|
+|club collection|/api/clubs/|Collection of all club resources|
+|club item|/api/clubs/{club}/|Single club resource|
+|review collection|/api/reviews/|Collection of all review resources|
+|review item|/api/reviews/{review}/|Single review resource|
+|review of book|/api/books/{book}/reviews/|Collection of reviews of a book|
+|review by user|/api/users/{user}/reviews/|Collection of reviews by a user|
+|discussion collection|/api/discussions/|Collection of all discussion resources|
+|discussion item|/api/discussions/{discussion}|Single discussion resouce|
+|discussion of club|/api/clubs/{club}/discussions/|Collection of discussion of a club|
+|book of club|/api/clubs/{club}/books/|Collection of book of a club|
+|comment collection|/api/comments/|Collection of all comment resources|
+|comment item|/api/comments/{comment}/|Single comment resource|
+|comment of discussion|/api/discussions/{discussion}/comments/|Collection of comment of a discussion|
+|comment of user|/api/users/{user}/comments/|Collection of comment of user|
+
 
 :pencil2: *Draw here your state machine diagram*
 
