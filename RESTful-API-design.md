@@ -117,9 +117,21 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
-
+|user collection       |    /api/users/          |     A list of all users                 |
+|user item       |     /api/users/{user}/         |      A particular user                |
+|user comment collection|/api/users/{user}/comments/|A list of all comments of a user|
+|user book collection|/api/users/{user}/books/|A list of all the books of a user|
+|club collection|/api/clubs/|A list of all clubs|
+|club item|/api/clubs/{club}|A particular club|
+|club user collection|/api/clubs/{club}/users/|All the users of a club|
+|club discussion collection|/api/clubs/{club}/discussions/|All the discussion of a club|
+|Discussion book collection|/api/clubs/{club}/discussions/{discussion}/books/|All the books of a discussion|
+|Discussion comments collection|/api/clubs/{club}/discussions/{discussion}/comments/|All the comments of a discussion|
+|club books collection|/api/clubs/{club}/books/|All the books of the club|
+|book collection|/api/books/|A list of all books|
+|book item|/api/books/{book}|A particular book|
+|book review collection|/api/books/{book}/reviews/|All book reviews of a book|
+|book review item|/api/books/{book}/reviews/{user}/|A book review of a book by a user|
 
 :pencil2: *Draw here your state machine diagram*
 
