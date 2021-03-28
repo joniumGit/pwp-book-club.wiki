@@ -206,6 +206,10 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 :pencil2: *Write here your text*
 
+For a guest user who doesn't log in. They can search for books and see the rating and reviews about the book.
+
+For a user that logs in. They can see and manage the books collection that they've marked and the reviews accordingly.
+
 
 
 ## Related work
