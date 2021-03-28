@@ -249,7 +249,9 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 :pencil2: *Write here your text*
 
-Douban, A chinese application that shares the same idea of this project except it has more functionalities and a massive user base, including rating and sharing own ideas about books, movies and music. It also forms interest groups. Douban is implemented with RESTful API design. Resources, such as the collection of user likes are stored in the URI. Clients can use different methods (GET, POST, PUT, DELETE) to manage the resources. Different responses and status codes are used for different situations.
+Douban, A chinese application that shares the same idea of this project except it has more functionalities and a massive user base, including rating and sharing own ideas about books, movies and music. It also forms interest groups. 
+
+Douban is implemented with RESTful API design. Resources, such as the collection of user likes are stored in the URI. Clients can use different methods (GET, POST, PUT, DELETE) to manage the resources. Different responses and status codes are used for different situations.
 
 
 ## Resources allocation
