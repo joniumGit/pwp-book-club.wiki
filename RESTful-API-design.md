@@ -136,7 +136,7 @@ You can get a maximum of 2.5 points after completing this section.
 
 
 :pencil2: *Draw here your state machine diagram*
-![Resources state diagram](/pic/resources.png)
+![Resources state diagram](/wiki/pic/resources.png)
 
 
 ## Uniform interface
