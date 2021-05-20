@@ -306,19 +306,19 @@ You can get a maximum of 8.0 points in this section:
 
 :pencil2: *Write here your text*
 
-Addressability
+**Addressability**
 
 The API is addressable. Each resource has been assigned with a unique URI.
 
-Uniform Interface
+**Uniform Interface**
 
 All the HTTP requests behaves the same when dealing with different resources.
 
-Statelessness
+**Statelessness**
 
 The server does not need to process or store the session data. The data and requests are provided by the client. Resources are retrieved as pre-defined with desired actions upon them.
 
-Connectivity
+**Connectivity**
 
 All the resources are connected as shown in the state diagram.
 
