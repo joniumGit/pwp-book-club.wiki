@@ -253,9 +253,9 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 :pencil2: *Write here your text*
 
-Douban, A chinese application that shares the same idea of this project except it has more functionalities and a massive user base, including rating and sharing own ideas about books, movies and music. It also forms interest groups. 
+1. Douban, a popular Chinese application. It has many functions, including rating and sharing ideas about books, movies and music. It also forms interest groups. Douban is implemented with RESTful API design. Resources, such as the collection of user likes are stored in the URI. Clients can use different methods (GET, POST, PUT, DELETE) to manage the resources. Different responses and status codes are used for different situations.
 
-Douban is implemented with RESTful API design. Resources, such as the collection of user likes are stored in the URI. Clients can use different methods (GET, POST, PUT, DELETE) to manage the resources. Different responses and status codes are used for different situations.
+2. Goodreads [Goodreads API documentation](https://www.goodreads.com/api) is an American website and application. The concept is to record and share reading history and build a reading community. In addition, it also offers personalized recommendation of books. Goodreads use HTTP requests to implement API methods.
 
 
 ## Resources allocation
