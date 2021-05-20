@@ -6,4 +6,4 @@
 |Author 2 name|   Zuojia Peng      |                
 |Author 3 name|         |                   
 |Author 4 name|         |                               
-|Evaluation mode |  Final delivery    |              
+|Evaluation mode |  Final deliverable    |              
