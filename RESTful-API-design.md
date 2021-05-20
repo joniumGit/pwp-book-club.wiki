@@ -256,7 +256,7 @@ You can get a maximum of 13.75 points in this section:
 
 :pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
 
-[Hypermedia API documentation](https://app.apiary.io/bookclub4/editor) includes:
+[Hypermedia API documentation](https://bookclub4.docs.apiary.io) includes:
 * API link relations
 * Semantic descriptors 
 * Gruop entry 
