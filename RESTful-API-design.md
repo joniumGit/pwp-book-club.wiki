@@ -189,7 +189,18 @@ ___
 |Book item|X|X|||| 
 |Club collection|X|||X|X|
 |Club item|X|X|||| 
-
+|Review collection|X|||X|X| 
+|Review item|X|X||||  
+|Review of book|X|||||
+|Review by user|X|X||X|X|
+|Discussion collection|X|||X|X| 
+|Discussion item|X|X|||| 
+|Discussion of club|X|||X|X|
+|Book of club|X|||X|X|
+|Comment collection|X|||X|X| 
+|Comment item|X|X|||| 
+|Comment of discussion|X|X||X|X|
+|Comment of user|X|||X|X|
 
 
 ## API design
