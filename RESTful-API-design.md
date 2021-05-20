@@ -138,6 +138,8 @@ You can get a maximum of 2.5 points after completing this section.
 |comment of discussion|/api/discussions/{discussion}/comments/|Collection of comment of a discussion|
 |comment of user|/api/users/{user}/comments/|Collection of comment of user|
 
+Because of time limitation, we will implement firstly the beginning six resources for the time being.
+
 
 :pencil2: *Draw here your state machine diagram*
 
@@ -181,11 +183,12 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
+|User collection|X|||X|X| 
+|User item|X|X||||  
+|Book collecton|X|||X|X|  
+|Book item|X|X|||| 
+|Club collection|X|||X|X|
+|Club item|X|X|||| 
 
 
 
