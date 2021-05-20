@@ -125,14 +125,9 @@ You can get a maximum of 2.5 points after completing this section.
 |book item|/api/books/{book}/|Single book resource|
 |club collection|/api/clubs/|Collection of all club resources|
 |club item|/api/clubs/{club}/|Single club resource|
-|review collection|/api/reviews/|Collection of all review resources|
-|review item|/api/reviews/{review}/|Single review resource|
-|Review of Book|/api/books/{book}/reviews/|Collection of reviews of a book|
-|Review by User|/api/users/{user}/reviews/|Collection of reviews by a user|
-|Book of User|/api/users/{user}/books|Collection of book of user|
-|User of Club|/api/clubs/{club}/users|Users collection of a club|
-|Book of Club|/api/clubs/{club}/books/|Collection of book of a club|
-
+|BooksByClub|/api/clubs/{club}/books|Book collection of a club|
+|UsersByClub|/api/clubs/{club}/users|User collection of a club|
+|BooksByUser|/api/users/{user}/books|Book collection of a user|
 
 
 :pencil2: *Draw here your state machine diagram*
