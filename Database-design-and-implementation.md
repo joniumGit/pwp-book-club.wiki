@@ -133,6 +133,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|BIGINT UNSIGNED|NOT NULL|Primary key||PRIMARY KEY|
 |handle|VARCHAR(64)|NOT NULL||Is unique||
+|owner|VARCHAR(64)|The owner should exist in username collection|The owner of the club|nullable|users|
 |description|VARCHAR(2048)||Description about the club|Default is NULL||
 |deleted|TINYINT(0)|NOT NULL||Default is 0||
 |created_at|DATETIME|||Default is CURRENT_TIMESTAMP||
