@@ -327,7 +327,7 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Database implementation, unit test|Joni Liljeblad|| 
-|Github Documentation|Zuojia Peng|3 hours| 
+|Github Documentation|Zuojia Peng|2 hours| 
 |||| 
 |||| 
 |||| 
