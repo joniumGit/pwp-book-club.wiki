@@ -334,6 +334,6 @@ All the resources are connected as shown in the state diagram.
 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Resources and API design, Blueprint Apiary documentation, GitHub documentation|Zuojia Peng|18 hours| 
+|Resources and API design, Blueprint Apiary documentation, GitHub documentation|Zuojia Peng|20 hours| 
 |||| 
 |||| 
