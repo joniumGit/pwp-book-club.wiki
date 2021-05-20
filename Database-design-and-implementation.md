@@ -326,8 +326,8 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Implementation|Joni Liljeblad|| 
-|Documentation & testing|Zuojia Peng|3 hours| 
+|Database implementation, unit test|Joni Liljeblad|| 
+|Github Documentation|Zuojia Peng|3 hours| 
 |||| 
 |||| 
 |||| 
