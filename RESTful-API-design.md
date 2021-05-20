@@ -178,9 +178,9 @@ ___
 |Book item|X|X|||| 
 |Club collection|X|||X|X|
 |Club item|X|X|||| 
-|UsersByClub|X||X|X|
+|UsersByClub|X|||X|X|
 |BooksByClub|X|||X|X|
-|BooksByUser|X||X|X|
+|BooksByUser|X|||X|X|
 
 
 ## API design
