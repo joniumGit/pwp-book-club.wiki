@@ -91,13 +91,12 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-Bookclub API is a platform for readers to mark their reading activities and share opinions about a book or topic. As the process of reading becomes digitalized, BookClub API is needed by book lovers to record and express, also libraries and bookstores to promote their services. 
+BookClub API is a simple API for users, books and clubs. The most basic functions include managing user, book and club data. This is fundamental and can be adapted to any business model.
 
-BookClub API has three main functionalities that are related to each other:
-<li>Keeps a list of users and their reviews and comments.<\li>
-<li>Keeps a list of books and the ratings accordingly<\li>
-<li>Keeps a list of clubs. The clubs can host discussions and recommend books<\li>
-To fulfill the functionalities above, the database includes 6 inter-connected groups featuring club, book, user, discussion, review and comment.
+In addition, Bookclub API can be extended to a platform for readers to mark their reading activities and share opinions about a book or topic. Book lovers globally would love to have a handy way to record their reading journey and express their thoughts. Also, As the process of reading becomes digitalized, bookclub API can be applied in libraries and bookstores to promote their services. 
+
+Clients using this service may implement applications similiar to Spotify or Netflix service.
+
 
 ## Main concepts and relations
 ---
@@ -206,10 +205,9 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 :pencil2: *Write here your text*
 
-For a guest user who doesn't log in. They can search for books and see the rating and reviews about the book.
+JAVA client, web API. The client sends HTTP requests to retreive (GET) or modify (POST/PUT/DELETE) resources in the server. For some clients, a more intuitive user interface is designed for users to manage data. 
 
-For a user that logs in. They can see and manage the books collection that they've marked and the reviews accordingly.
-
+Web API will parse the HTTP requests and return a desired HTTP response.
 
 
 ## Related work
