@@ -256,6 +256,15 @@ You can get a maximum of 13.75 points in this section:
 
 :pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
 
+[Hypermedia API documentation](https://app.apiary.io/bookclub4/editor) includes:
+* API link relations
+* Semantic descriptors 
+* Gruop entry 
+* Examples of response and requests
+
+API documentation of the actual implementation version can be automatically rendered with Swagger UI tool: [Actual implementation](http://localhost:8000/docs).
+
+
 
 
 ## REST conformance
@@ -325,7 +334,7 @@ All the resources are connected as shown in the state diagram.
 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Implementation|Joni Liljeblad|| 
+|Github documentation|Zuojia Peng|6 hours| 
 |||| 
 |||| 
