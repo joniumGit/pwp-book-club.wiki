@@ -165,7 +165,7 @@ Apart from the main concepts, there are 3 additional concepts featuring **review
 
 **A diagram of the main concepts and relations are illustrated in a Entity-relationship Diagram upon which the relational database is implemented. The Entity-relationship Diagram of BookClub API is as below:**
 
-![Entity-relationship Diagram of BookClub API](https://github.com/joniumGit/PWP-BookClub/wiki/pic/diagram.png?theme=dark)
+![Entity-relationship Diagram of BookClub API](https://github.com/joniumGit/PWP-BookClub/wiki/pic/diagram.png)
 
 ## API uses
 ---
@@ -261,7 +261,7 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Documentation|Zuojia Peng|5 hours| 
 |||| 
 |||| 
 |||| 
