@@ -127,22 +127,16 @@ You can get a maximum of 2.5 points after completing this section.
 |club item|/api/clubs/{club}/|Single club resource|
 |review collection|/api/reviews/|Collection of all review resources|
 |review item|/api/reviews/{review}/|Single review resource|
-|review of book|/api/books/{book}/reviews/|Collection of reviews of a book|
-|review by user|/api/users/{user}/reviews/|Collection of reviews by a user|
-|discussion collection|/api/discussions/|Collection of all discussion resources|
-|discussion item|/api/discussions/{discussion}|Single discussion resouce|
-|discussion of club|/api/clubs/{club}/discussions/|Collection of discussion of a club|
-|book of club|/api/clubs/{club}/books/|Collection of book of a club|
-|comment collection|/api/comments/|Collection of all comment resources|
-|comment item|/api/comments/{comment}/|Single comment resource|
-|comment of discussion|/api/discussions/{discussion}/comments/|Collection of comment of a discussion|
-|comment of user|/api/users/{user}/comments/|Collection of comment of user|
+|Review of Book|/api/books/{book}/reviews/|Collection of reviews of a book|
+|Review by User|/api/users/{user}/reviews/|Collection of reviews by a user|
+|Book of User|/api/users/{user}/books|Collection of book of user|
+|User of Club|/api/clubs/{club}/users|Users collection of a club|
+|Book of Club|/api/clubs/{club}/books/|Collection of book of a club|
 
-Because of time limitation, we will implement firstly the beginning six resources for the time being.
 
 
 :pencil2: *Draw here your state machine diagram*
-
+![Resources state diagram](https://github.com/joniumGit/PWP-BookClub/wiki/pic/resources.png)
 
 
 ## Uniform interface
@@ -191,16 +185,13 @@ ___
 |Club item|X|X|||| 
 |Review collection|X|||X|X| 
 |Review item|X|X||||  
-|Review of book|X|||||
-|Review by user|X|X||X|X|
+|Review of book|X|||X|X|
+|Review by user|X|||X|X|
 |Discussion collection|X|||X|X| 
 |Discussion item|X|X|||| 
 |Discussion of club|X|||X|X|
 |Book of club|X|||X|X|
-|Comment collection|X|||X|X| 
-|Comment item|X|X|||| 
-|Comment of discussion|X|X||X|X|
-|Comment of user|X|||X|X|
+
 
 
 ## API design
@@ -325,10 +316,16 @@ You can get a maximum of 8.0 points in this section:
 
 
 :pencil2: *Write here your text*
+Addressability
+The API is addressable. Each resource has been assigned with a unique URI.
+Uniform Interface
+All the HTTP requests behaves the same when dealing with different resources.
+Statelessness
+The server does not need to process or store the session data. The data and requests are provided by the client. Resources are retrieved as pre-defined with desired actions upon them.
+Connectivity
+All the resources are connected as shown in the state diagram.
 
 
-
-## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |||| 
