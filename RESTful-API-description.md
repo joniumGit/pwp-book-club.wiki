@@ -205,10 +205,6 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 ---
 
-
-
-:pencil2: *Write here your text*
-
 #### Mobile Client
 A mobile application could be implemented to allow an user to manage their book collection and clubs. The application would implement all user related functionality in the API. It has to allow the user to _add_, _modify_, and _delete_ their book collection and write _reviews_.
 User should be allowed to browse clubs and manage their club collection similarly to the book collection.
@@ -258,9 +254,6 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 ---
 
-
-
-:pencil2: *Write here your text*
 
 1. Douban, a popular Chinese application. It has many functions, including rating and sharing ideas about books, movies and music. It also forms interest groups. Douban is implemented with RESTful API design. Clients can use different methods (GET, POST, PUT, DELETE) to manage the resources. Douban has a mobile client and a Website to consume its services. The website allows anonymous access to the services to provide an overview of the available content, akin to the third suggestion in section **API uses**, and the mobile application allows access to full features after registering to the service.
 
