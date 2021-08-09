@@ -209,9 +209,16 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 :pencil2: *Write here your text*
 
-JAVA client, web API. The client sends HTTP requests to retreive (GET) or modify (POST/PUT/DELETE) resources in the server. For some clients, a more intuitive user interface is designed for users to manage data. 
+#### Mobile Client
+A mobile application could be implemented to allow an user to manage their book collection and clubs. The application would implement all user related functionality in the API. It has to allow the user to _add_, _modify_, and _delete_ their book collection and write _reviews_.
+User should be allowed to browse clubs and manage their club collection similarly to the book collection.
 
-Web API will parse the HTTP requests and return a desired HTTP response.
+#### Manager
+A management application for administration could be developed which would allow modification of everything in the API. This application would allow creating an modifying multiple users, clubs and books. Reviewing reviews and comments should be included and could be used to delete inappropriate content. Also, administering the book collection would be important.
+
+#### Viewer
+A simple anonymous viewer application could be implemented to allow for reading reviews about books and viewing statistics about them.
+The application would only implement the book listing and navigation features in the API, to allow an user to view books and their reviews.
 
 
 ## Related work
@@ -255,16 +262,15 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 :pencil2: *Write here your text*
 
-1. Douban, a popular Chinese application. It has many functions, including rating and sharing ideas about books, movies and music. It also forms interest groups. Douban is implemented with RESTful API design. Resources, such as the collection of user likes are stored in the URI. Clients can use different methods (GET, POST, PUT, DELETE) to manage the resources. Different responses and status codes are used for different situations.
+1. Douban, a popular Chinese application. It has many functions, including rating and sharing ideas about books, movies and music. It also forms interest groups. Douban is implemented with RESTful API design. Clients can use different methods (GET, POST, PUT, DELETE) to manage the resources. Douban has a mobile client and a Website to consume its services. The website allows anonymous access to the services to provide an overview of the available content, akin to the third suggestion in section **API uses**, and the mobile application allows access to full features after registering to the service.
 
-2. Goodreads [Goodreads API documentation](https://www.goodreads.com/api) is an American website and application. The concept is to record and share reading history and build a reading community. In addition, it also offers personalized recommendation of books. Goodreads use HTTP requests to implement API methods.
+2. Goodreads [Goodreads API documentation](https://www.goodreads.com/api) is an American website and application using RESTful design. The concept is to record and share reading history and build a reading community. In addition, it also offers personalized recommendation of books. Goodreads provides a social platform for reading books. The service has both a web frontend and a mobile client, both offering services similar to this project and Douban. The linked API documentation is for Goodreads 3rd party API, through which they share book statistics and with authorization user statistics.
+
+Both of the example APIs provide functionality centered around an user having their own collection of books/movies/music etc. The services expand on this concept by connecting users and thus adding features commonly found in social media, for example: friends. Both of the services allow for similar features as this project, but offer a more comprehensive featureset. It seems both of them use REST technology, however their design is not based on the HATEOS principle.
 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Documentation|Zuojia Peng|5 hours| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Documentation|Joni Liljeblad|5 hours| 
