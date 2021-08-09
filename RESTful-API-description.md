@@ -91,11 +91,20 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-BookClub API is a simple API for users, books and clubs. The most basic functions include managing user, book and club data. This is fundamental and can be adapted to any business model.
+BookClub is a simple API for managing a small social platform for book readers. 
+The API functions include user creation, personal reading statistics and progress tracking, book reviews, and social features in the form of user created and managed book clubs.
 
-In addition, Bookclub API can be extended to a platform for readers to mark their reading activities and share opinions about a book or topic. Book lovers globally would love to have a handy way to record their reading journey and express their thoughts. Also, As the process of reading becomes digitalized, bookclub API can be applied in libraries and bookstores to promote their services. 
+Bookclub is useful for managing a small social platform wich is designed with book readers in mind.
+The API can be useful as a backend for a personal journal or as a platform used by multiple book lovers sharing their experiences.
+The application could be used for local book clubs, libraries or schools for organizing and managing book reading events and discussions and promoting their services.
 
-Clients using this service may implement applications similiar to Spotify or Netflix service.
+Clients using this service may implement applications similar to the sites [IMDB](https://www.imdb.com/) and [Rotten Tomatoes](https://www.rottentomatoes.com/).
+The API provides basic CRUD functionality for all individual resources it provides. 
+Hypermedia content is served as [MASON](https://github.com/JornWildt/Mason) and the entity relations in place provide a clear and simple way to navigate the API.
+All resources are served with MASON controls pointing to other relevant resources, e.g. a Book linking to all reviews for it and clubs it's linked to. 
+The API design aims to provide a complete description of every single resource in order to ease client development and api navigation.
+All error messages are descriptive and the API itself is tested comprehensively to minimize any chance of unexpecte error states.
+Due to the HATEOS design the backend can evolve independently from the client, which eases the maintenance burden on any possible implementation.
 
 
 ## Main concepts and relations
@@ -164,7 +173,7 @@ Apart from the main concepts, there are 3 additional concepts featuring **review
 
 **A diagram of the main concepts and relations are illustrated in a Entity-relationship Diagram upon which the relational database is implemented. The Entity-relationship Diagram of BookClub API is as below:**
 
-![Entity-relationship Diagram of BookClub API](https://github.com/joniumGit/PWP-BookClub/wiki/pic/diagram.png)
+[[/pic/diagram.png]]
 
 ## API uses
 ---
