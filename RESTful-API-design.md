@@ -168,20 +168,14 @@ You can get a maximum of 0.75 points after completing this section.
 
 ___
 
-:pencil2: *This table might serve you as a guide*
-
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|User collection|X|||X|X| 
-|User item|X|X||||  
-|Book collecton|X|||X|X|  
-|Book item|X|X|||| 
-|Club collection|X|||X|X|
-|Club item|X|X|||| 
-|UsersByClub|X|||X|X|
-|BooksByClub|X|||X|X|
-|BooksByUser|X|||X|X|
-
+|User collection  |X| | |X| | 
+|User item        |X|X| | |X|  
+|Book collection  |X| | |X| |  
+|Book item        |X|X| | |X| 
+|Club collection  |X| | |X| |
+|Club item        |X|X| | |X|
 
 ## API design
 
