@@ -72,11 +72,14 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 ---
 
+#### Users, Books, Clubs collections
+- POST create
+- GET get all
 
-
-:pencil2: *Write here your text*
-
-
+#### Book, User, Club resource
+- PUT modify
+- GET view
+- DELETE delete
 
 ## Resources implementation
 <details>
@@ -201,9 +204,7 @@ In this section you can get a maximum of <strong>12</strong> points:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Implementation|Zuojia Peng|12 Hours|
+|Documentation and Implementation|Joni Liljeblad|1 week|  
 
 
