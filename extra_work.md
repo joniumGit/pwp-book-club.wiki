@@ -27,11 +27,10 @@ You can get a maximum of 15 points. Those points can only be used if the student
 
 ---
 
+#### Java-Mason
+A Java Library for serializing/de-serializing MASON was implemented using [Jackson](https://github.com/FasterXML/jackson) and it is available on GitHub at [java-mason](https://github.com/joniumGit/java-mason). It implements the full MASON spec using polymorphic serialization (Serializing interfaces) and comes with a ready-to-use implementation and has comprehensive unit tests. Not available in Maven Central yet.
+
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|java-mason|Joni Liljeblad|1 week| 
