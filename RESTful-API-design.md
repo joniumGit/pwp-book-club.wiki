@@ -113,21 +113,14 @@ You can get a maximum of 2.5 points after completing this section.
 
 ---
 
-:pencil2: *This table might serve you as a guide*
-
-
-
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
-|user collection|/api/users/|Collection of all user resources|
-|user item|/api/users/{user}|Single user resource|
-|book collection|/api/books/|Collection of all book resources|
-|book item|/api/books/{book}/|Single book resource|
-|club collection|/api/clubs/|Collection of all club resources|
-|club item|/api/clubs/{club}/|Single club resource|
-|BooksByClub|/api/clubs/{club}/books|Book collection of a club|
-|UsersByClub|/api/clubs/{club}/users|User collection of a club|
-|BooksByUser|/api/users/{user}/books|Book collection of a user|
+|user collection  |/users/            |Collection of all user resources|
+|user item        |/users/{username}  |Single user resource|
+|book collection  |/books/            |Collection of all book resources|
+|book item        |/books/{handle}/   |Single book resource|
+|club collection  |/clubs/            |Collection of all club resources|
+|club item        |/clubs/{handle}/   |Single club resource|
 
 
 :pencil2: *Draw here your state machine diagram*
