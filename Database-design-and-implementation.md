@@ -109,7 +109,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 #### General info
 - All of the model id's are **INT** type and **NOT NULL** defaulting to **AUTO_INCREMENT**
-- Any identifiable fields (_handle_, _uuid_) are **NOT NULL**.
+- Any identifiable fields (_handle_, _uuid_) are **NOT NULL** and **UNIQUE**.
 - Comments have a special field type of **UUID** (**BIGINT**), for which the default is **UUID_SHORT()**
 - The fields *created_at* and *updated_at* fields default to **CURRENT_TIMESTAMP** and *updated_at* is updated in all **UPDATE** operations.
 - Deletion is by default a _soft delete_ where a _deleted_ flag is set.
