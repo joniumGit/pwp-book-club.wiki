@@ -94,16 +94,16 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 BookClub is a simple API for managing a small social platform for book readers. 
 The API functions include user creation, personal reading statistics and progress tracking, book reviews, and social features in the form of user created and managed book clubs.
 
-Bookclub is useful for managing a small social platform wich is designed with book readers in mind.
+BookClub is useful for managing a small social platform which is designed with book readers in mind.
 The API can be useful as a backend for a personal journal or as a platform used by multiple book lovers sharing their experiences.
-The application could be used for local book clubs, libraries or schools for organizing and managing book reading events and discussions and promoting their services.
+The API could be used for local book clubs, libraries or schools for organizing and managing book reading events and discussions and promoting their services.
 
 Clients using this service may implement applications similar to the sites [IMDB](https://www.imdb.com/) and [Rotten Tomatoes](https://www.rottentomatoes.com/).
 The API provides basic CRUD functionality for all individual resources it provides. 
 Hypermedia content is served as [MASON](https://github.com/JornWildt/Mason) and the entity relations in place provide a clear and simple way to navigate the API.
 All resources are served with MASON controls pointing to other relevant resources, e.g. a Book linking to all reviews for it and clubs it's linked to. 
-The API design aims to provide a complete description of every single resource in order to ease client development and api navigation.
-All error messages are descriptive and the API itself is tested comprehensively to minimize any chance of unexpecte error states.
+The API design aims to provide a complete description of every single resource in order to ease client development and API navigation.
+All error messages are descriptive and the API itself is tested comprehensively to minimize any chance of unexpected error states.
 Due to the HATEOS design the backend can evolve independently from the client, which eases the maintenance burden on any possible implementation.
 
 
@@ -151,29 +151,24 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 ---
 
+#### The API is designed around an **User** entity that reads **Books**:
+A **Book** represents a real-world book.
+A **Book** has a short _handle_, a _full name_, an optional _description_ and the _page count_.
+An **User** has a _handle_ and an optional _description_ and a collection of **Books** they are reading. 
+For each book the reading status is recorded, books can be _liked_, _ignored_, and _reviewed_.
+When a **User** finishes reading a book they can author a **Review** of the book.
+A **Review** has an author (**User**), title, optional content and a 1-5 star rating for the **Book**.
+
+#### The API also provides features to group users into **Clubs**:
+A **User** can join a collection of users called a **Club**. 
+A **Club** contains one or more **Users** and has a single or none of the members as the owner.
+A **Club** can also link to any number of **Books**.
+A **Club** is the basic unit used for any social features and in the future any added content such as discussions would be added here.
 
 
-All of the concepts include 3 main concepts featuring <strong>club</strong>, <strong>book</strong> and <strong>user</strong>, and additional functionalities. 
+#### A diagram of the main concepts and relations:
 
-<strong>The main concepts and relations:</strong>
-<li>A club can have many users and a user can join many clubs.</li>
-<li>A user can mark many books and a book can have many users who mark it.</li>
-<li>A club can publish a list of books to read, are already read and to review.</li>
-
-Apart from the main concepts, there are 3 additional concepts featuring **review, discussion and comments**.
-
-**The additional concepts and relations:** 
-<li>A user can join different discussions and a discussion can show all the users</li>
-<li>A club can host many discussions and a user can join many discussions</li>
-<li>A user can have many reviews about differennt books.</li>
-<li>A book can have many reviews from different users and an average rating from all the reviews</li>
-<li>A book can have many discussions</li>
-<li>A user can have comments of reviews or in discussions</li>
-
-
-**A diagram of the main concepts and relations are illustrated in a Entity-relationship Diagram upon which the relational database is implemented. The Entity-relationship Diagram of BookClub API is as below:**
-
-[[/pic/diagram.png]]
+[[/pic/api-diagram.png]]
 
 ## API uses
 ---
