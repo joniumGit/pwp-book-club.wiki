@@ -107,92 +107,52 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 ---
 
-:pencil2: *The table can have the following structure*
+#### General info
+- All of the model id's are **INT** type and **NOT NULL** defaulting to **AUTO_INCREMENT**
+- Any identifiable fields (_handle_, _uuid_) are **NOT NULL**.
+- Comments have a special field type of **UUID** (**BIGINT**), for which the default is **UUID_SHORT()**
+- The fields *created_at* and *updated_at* fields default to **CURRENT_TIMESTAMP** and *updated_at* is updated in all **UPDATE** operations.
+- Deletion is by default a _soft delete_ where a _deleted_ flag is set.
 
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+The database is designed so that the _id_ fields are never passed out from the database and instead the resources are identified by the _handle_ or _uuid_ attributes. Relations are managed on the database side by foreign keys linking the _id_ fields. Any link fields and tables are clearly named an presented in the following database diagram.
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+The database schema is available in the repo in the [database module](https://github.com/joniumGit/PWP-BookClub/tree/master/code/database)
 
-**users**
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|BIGINT UNSIGNED|NOT NULL|Primary key|PRIMARY KEY||
-|username|VARCHAR(64)|NOT NULL|username of the user|Is unique||
-|description|VARCHAR(256)||Description about the user|Default is NULL||
-|deleted|TINYINT(0)|NOT NULL|When a user delete his account, Bookclub will delete the account according to privacy regulatiolns|Default is 0||
-|created_at|DATETIME|||Default is CURRENT_TIMESTAMP||
-|updated_at|DATETIME|||||
+##### Required fields:
+- User
+  - username
+- Club
+  - handle
+- Book
+  - handle
+  - full_name
+- Comment
+  - content (not enforced on db side)
+- Review
+  - stars (default 3)
+  - title
 
-**clubs**
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|BIGINT UNSIGNED|NOT NULL|Primary key||PRIMARY KEY|
-|handle|VARCHAR(64)|NOT NULL||Is unique||
-|owner|VARCHAR(64)|The owner should exist in username collection|The owner of the club|nullable|users|
-|description|VARCHAR(2048)||Description about the club|Default is NULL||
-|deleted|TINYINT(0)|NOT NULL||Default is 0||
-|created_at|DATETIME|||Default is CURRENT_TIMESTAMP||
-|updated_at|DATETIME|||||
+##### Other
+A single trigger is present to automatically update review status:
+```mysql
+-- Trigger
+DELIMITER $$
 
-**books**
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|BIGINT UNSIGNED|NOT NULL|Primary key||PRIMARY KEY|
-|handle|VARCHAR(64)|NOT NULL||Is unique||
-|full_name|VARCHAR(256)|NOT NULL||||
-|description|TEXT||Description about the book|||
-|pages|INTEGER||Total pages of the book|||
-|deleted|TINYINT(0)|NOT NULL||Default is 0||
-|created_at|DATETIME|||Default is CURRENT_TIMESTAMP||
-|updated_at|DATETIME|||||
+CREATE TRIGGER trg_review_status
+    AFTER INSERT
+    ON reviews
+    FOR EACH ROW
+BEGIN
+    UPDATE user_books ubl
+    SET ubl.reviewed = 1
+    WHERE new.user_id = ubl.user_id
+      AND new.book_id = ubl.book_id;
+END $$
 
-**discussions**
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|BIGINT UNSIGNED|NOT NULL|Primary key||PRIMARY KEY|
-|topic|TEXT||Topic of the discussion|||
-|deleted|TINYINT(0)|NOT NULL||Default is 0||
-|created_at|DATETIME|||Default is CURRENT_TIMESTAMP||
-|updated_at|DATETIME|||||
+DELIMITER ;
+```
 
-**comments_data**
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|BIGINT UNSIGNED|NOT NULL|Primary key||PRIMARY KEY|
-|user_id|BIGINT UNSIGNED|NOT NULL|The commenter identifier|Is unique|FOREIGN KEY user/id|
-|content|TEXT||The comment content|||
-|pending|TINYINT(0)|NOT NULL|Pending status of the comment|Default is 1||
-|deleted|TINYINT(0)|NOT NULL|deleted is 1 in two cases: when the user deletes the comment or the user is deleted|Default is 0||
-|created_at|DATETIME|||Default is CURRENT_TIMESTAMP||
-|updated_at|DATETIME|||||
-
-**reviews**
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|BIGINT UNSIGNED|NOT NULL|Primary key||PRIMARY KEY|
-|user_id|BIGINT UNSIGNED|The review is from this user|The review is given by this user|| FOREIGN KEY users/id|
-|book_id|BIGINT UNSIGNED||The review is about this book|Default is NULL|FOREIGN KEY books/id|
-|stars|TINYINT|NOT NULL|The ranking of the book by the user, on a scale of 1 to 5|Default is 3||
-|title|VARCHAR(128)|NOT NULL|The title of the review|||
-|deleted|TINYINT(0)|NOT NULL||Default is 0||
-|created_at|DATETIME|||Default is CURRENT_TIMESTAMP||
-|updated_at|DATETIME|||||
-
-**user_book_listing**
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|user_id|BIGINT UNSIGNED|NOT NULL|List all the books of this user||PRIMARY KEY, FOREIGN KEY users/id|
-|book_id|BIGINT UNSIGNED|NOT NULL||Default is NULL|PRIMARY KEY, FOREIGN KEY books/id|
-|reading_status|ENUM ('pending', 'reading', 'complete')|||Default is NULL||
-|reviewed|TINYINT(0)|NOT NULL||Default is 0||
-|ignored|TINYINT(0)|NOT NULL||Default is 0||
-|like_status|ENUM('liked', 'disliked')|||Default is NULL||
-|current_page|INTEGER|||Default is NULL||
+Also a view **books_statistics** is provided for viewing book statistics.
 
 #### Diagram of the database
 
