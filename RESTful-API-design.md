@@ -113,18 +113,43 @@ You can get a maximum of 2.5 points after completing this section.
 
 ---
 
-|  Resource name       | Resource url | Resource description |
+#### Collection resources
+
+Collection resources return an overview of multiple resources with minimal number of controls added and controls related to the collection.
+
+|  Resource name       | Resource url | Notes |
 |:-------------------: |:------------:|:--------------------:|
-|user collection  |/users/            |Collection of all user resources|
-|user item        |/users/{username}  |Single user resource|
-|book collection  |/books/            |Collection of all book resources|
-|book item        |/books/{handle}/   |Single book resource|
-|club collection  |/clubs/            |Collection of all club resources|
-|club item        |/clubs/{handle}/   |Single club resource|
+|Users       |/users/       ||
+|Clubs       |/clubs/       ||
+|Books       |/books/       ||
+|Reviews     |/reviews/     |**Unmodifiable** collection of all reviews in the system for browsing|
+|Reviews     |/books/{handle}/reviews    |Collection of reviews for a specific book|
+|UserReviews           |/users/{username}/reviews  || 
+|UserComments          |/users/{username}/comments ||
 
+#### Resources
 
-:pencil2: *Draw here your state machine diagram*
-![Resources state diagram](https://raw.githubusercontent.com/wiki/JoniumGit/PWP-BookClub/pic/resources.png)
+Simple resource endpoints return the complete description and all related controls for a singular description of a resource.
+
+|  Resource name       | Resource url |
+|:-------------------: |:------------:|
+|User        |/users/{username}  |
+|Club        |/clubs/{handle}/   |
+|Book        |/books/{handle}/   |
+|Review      |/books/{handle}/reviews/{username}/           |
+|Comment     |/books/{handle}/reviews/{username}/{id}       |
+
+#### State diagram
+
+Note that due to how reviews and comments are inherently coupled they are served as a unified _review container_, which serves as a container fora review and all its comments. Depending on the implementation of the endpoint, the container can also omit the comments and return a count of comments for the review or similar solutions, which would all be implemented with query parameters. The individual comments are themselves addressable for modifying and deletion purposes. It should be noted that the comment **id** will not be globally unique and will thus only make sense using the URI described in the table above. All reviews are however unique as a single user is allowed a single review for any book.
+
+The diagram is split into two areas of the API: _Social_ and _Core_. The _Core_ functionality should work without the _Social_ functionality and likewise, allowing a minimized implementation of the service allowing only a single user. However, all of the _Core_ functionality should support multiple users.
+
+The upper-right corner has the _HUB_ resource, which is the entry point for the API and will be linked to from each resource. This is designed to allow for a "home button", that will then serve all the most important navigational methods.
+
+Resource relations marked in `red` describe relations that require query parameters in the linked collections to work. These relations produce reduced collections for a resource e.g. Books that the user is reading. The _up_ relation is intended to return to the parent resource for which the reduced collection was produced for. Similarly, the _up_ control is present in the _review container_ to allow an user viewing a single comment to "go up" to view the full context.
+
+[[/pic/state-diagram.png]]
 
 
 ## Uniform interface
@@ -163,12 +188,11 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|User collection  |X| | |X| | 
-|User item        |X|X| | |X|  
-|Book collection  |X| | |X| |  
-|Book item        |X|X| | |X| 
-|Club collection  |X| | |X| |
-|Club item        |X|X| | |X|
+|Collections       |X| | |X| | 
+|Singular resource |X|X| | |X|
+
+All collections will offer both _GET_ and _POST_ methods, _POST_ is used for adding new elements into the collection.
+All singular resources will offer _GET_, _PUT_ and _DELETE_ methods. _PUT_ is used to modify a single resource.
 
 ## API design
 
