@@ -265,5 +265,5 @@ Both of the example APIs provide functionality centered around an user having th
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Documentation|Zuojia Peng|5 hours| 
+|Documentation|Zuojia Peng (Spring) |5 hours| 
 |Documentation|Joni Liljeblad|5 hours| 
