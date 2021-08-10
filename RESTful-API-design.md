@@ -267,7 +267,7 @@ You can get a maximum of 13.75 points in this section:
 
 :pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
 
-[Hypermedia API documentation](https://bookclub4.docs.apiary.io) includes:
+~~[Hypermedia API documentation](https://bookclub4.docs.apiary.io) includes:~~ (removed)
 * API link relations
 * Semantic descriptors 
 * Gruop entry 
@@ -323,28 +323,29 @@ You can get a maximum of 8.0 points in this section:
 ---
 
 
+#### Addressability
 
-:pencil2: *Write here your text*
+All of the exposed resources have their own URI's and are uniquely addressable in all contexts that they make sense in. None of the information is served as incomplete representations, all representations are complete and self explanatory, only additional information is added. All resources of interest have their own endpoints and a single endpoint serves a single purpose, e.g. Books endpoint only serves collections of Books.
 
-**Addressability**
+#### Uniform Interface
 
-The API is addressable. Each resource has been assigned with a unique URI.
+Resources are identified by their URI and the content served does not depend on it. All of the content could be served in various data formats if the server supports them. Hypermedia included in each resource tells the client which actions are available for each resource that it is currently viewing. All of the resources return self contained representations that do not require any additional information to understand and provide all actions that can be performed on them. Any client consuming the API does not need to code in any part of the resource representations and allows the client and backend to evolve independently.
 
-**Uniform Interface**
 
-All the HTTP requests behaves the same when dealing with different resources.
+#### Statelessness
 
-**Statelessness**
+The server does not require any data to be stored. All of the exposed resources contain enough data to make sense by themselves and the state can be maintained in the URI and embedded MASON information, thus allowing the server to be completely free of any stateful information. The application state is retained in the hypermedia embedded in each resource representation returned by the server. 
 
-The server does not need to process or store the session data. The data and requests are provided by the client. Resources are retrieved as pre-defined with desired actions upon them.
+#### Connectivity
 
-**Connectivity**
+The resources are served with embedded MASON information about other relevant and available resources and operations that can be performed on a resource. The API conforms to _HATEOS_ principles and all of the resources it exposes are connected by a path of some length. The API is navigable starting from any URI and does not contain any dead ends.
 
-All the resources are connected as shown in the state diagram.
+#### Overview
+
+The server can handle requests from any client as long as the client uses a _Content-Type_ understood by the server. All returned responses contain a correct _Content-Type_ header and hypermedia information for navigating the API and acting on the individual resources. The server itself is stateless and doesn't care about the client implementation or state. All of the resources are identified by their unique URI's and all modifications and actions are performed with hypermedia controls embedded in their representations. The resources link to any relevant resources and important navigational resources. If any data is cacheable it is clearly stated by the server using response headers. The naming conventions used in the server design are self explanatory and not overly complex.
 
 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Resources and API design, Blueprint Apiary documentation, GitHub documentation|Zuojia Peng|20 hours| 
-|||| 
-|||| 
+|Resources and API design, Blueprint Apiary documentation, GitHub documentation|Zuojia Peng (Spring)|20 hours| 
+|Documentation|Joni Liljeblad|1 day|
