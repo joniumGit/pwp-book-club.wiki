@@ -137,11 +137,11 @@ Simple resource endpoints return the complete description and all related contro
 |Club        |/clubs/{handle}/   |
 |Book        |/books/{handle}/   |
 |Review      |/books/{handle}/reviews/{username}/           |
-|Comment     |/books/{handle}/reviews/{username}/{id}       |
+|Comment     |/books/{handle}/reviews/{username}/{uuid}     |
 
 #### State diagram
 
-Note that due to how reviews and comments are inherently coupled they are served as a unified _review container_, which serves as a container fora review and all its comments. Depending on the implementation of the endpoint, the container can also omit the comments and return a count of comments for the review or similar solutions, which would all be implemented with query parameters. The individual comments are themselves addressable for modifying and deletion purposes. It should be noted that the comment **id** will not be globally unique and will thus only make sense using the URI described in the table above. All reviews are however unique as a single user is allowed a single review for any book.
+Note that due to how reviews and comments are inherently coupled they are served as a unified _review container_, which serves as a container fora review and all its comments. Depending on the implementation of the endpoint, the container can also omit the comments and return a count of comments for the review or similar solutions, which would all be implemented with query parameters. The individual comments are themselves addressable for modifying and deletion purposes. All reviews are however unique as a single user is allowed a single review for any book.
 
 The diagram is split into two areas of the API: _Social_ and _Core_. The _Core_ functionality should work without the _Social_ functionality and likewise, allowing a minimized implementation of the service allowing only a single user. However, all of the _Core_ functionality should support multiple users.
 
