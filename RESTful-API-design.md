@@ -263,19 +263,8 @@ You can get a maximum of 13.75 points in this section:
 
 ---
 
-
-
-:pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
-
-~~[Hypermedia API documentation](https://bookclub4.docs.apiary.io) includes:~~ (removed)
-* API link relations
-* Semantic descriptors 
-* Gruop entry 
-* Examples of response and requests
-
-API documentation of the actual implementation version can be automatically rendered with Swagger UI tool: [Actual implementation](http://localhost:8000/docs).
-
-
+ApiDoc is hosted with the server at `/docs` and `/static/links.html`. 
+- [Example server (TODO: add this)](https://example.com/)
 
 
 ## REST conformance
