@@ -119,13 +119,17 @@ Collection resources return an overview of multiple resources with minimal numbe
 
 |  Resource name       | Resource url | Notes |
 |:-------------------: |:------------:|:--------------------:|
-|Users       |/users/       ||
-|Clubs       |/clubs/       ||
-|Books       |/books/       ||
-|Reviews     |/reviews/     |**Unmodifiable** collection of all reviews in the system for browsing|
-|Reviews     |/books/{handle}/reviews    |Collection of reviews for a specific book|
-|UserReviews           |/users/{username}/reviews  || 
-|UserComments          |/users/{username}/comments ||
+|Users                 |/users/       ||
+|UsersBooks            |/users/{username}/books       ||
+|UsersReviews          |/users/{username}/reviews/  || 
+|UsersComments         |/users/{username}/comments/ ||
+|Clubs                 |/clubs/       ||
+|ClubsUsers            |/clubs/{handle}/users||
+|ClubsBooks            |/clubs/{handle}/books||
+|Books                 |/books/       ||
+|AllReviews            |/reviews/     |**Unmodifiable** collection of all reviews in the system for browsing|
+|Reviews               |/books/{handle}/reviews/    |Collection of reviews for a specific book|
+|ReviewsComments       |/books/{handle}/reviews/{id}/comments/    |Collection of comments for a specific review|
 
 #### Resources
 
@@ -134,10 +138,13 @@ Simple resource endpoints return the complete description and all related contro
 |  Resource name       | Resource url |
 |:-------------------: |:------------:|
 |User        |/users/{username}  |
+|ClubUser    |/clubs/{handle}/users/{username}  |
+|ClubBook    |/clubs/{handle}/books/{handle}  |
 |Club        |/clubs/{handle}/   |
 |Book        |/books/{handle}/   |
-|Review      |/books/{handle}/reviews/{username}/           |
-|Comment     |/books/{handle}/reviews/{username}/{uuid}     |
+|UserBook    |/users/{username}/books/{handle}   |
+|Review      |/books/{handle}/reviews/{id}/           |
+|Comment     |/books/{handle}/reviews/{id}/comments/{id}     |
 
 #### State diagram
 
@@ -189,10 +196,12 @@ ___
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
 |Collections       |X| | |X| | 
-|Singular resource |X|X| | |X|
+|Singular resource (excl. Review and Comment) |X|X| | |X|
+|Review and Comment |X| |X| |X|
 
 All collections will offer both _GET_ and _POST_ methods, _POST_ is used for adding new elements into the collection.
 All singular resources will offer _GET_, _PUT_ and _DELETE_ methods. _PUT_ is used to modify a single resource.
+Comments and Reviews are using _PATCH_ for modifications as they are dependent on each other for existence and their modification doesn't require a full entity.
 
 ## API design
 
@@ -264,7 +273,7 @@ You can get a maximum of 13.75 points in this section:
 ---
 
 ApiDoc is hosted with the server at `/docs` and `/static/links.html`. 
-- [Example server (TODO: add this)](https://example.com/)
+- [Example server can be found later from this hub link](https://api.jonium.dev/)
 
 
 ## REST conformance

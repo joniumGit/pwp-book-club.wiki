@@ -72,14 +72,8 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 ---
 
-#### Users, Books, Clubs collections
-- POST create
-- GET get all
-
-#### Book, User, Club resource
-- PUT modify
-- GET view
-- DELETE delete
+Everything implemented is listed in the docs:
+- [Example server can be found later from this hub link](https://api.jonium.dev/)
 
 ## Resources implementation
 <details>

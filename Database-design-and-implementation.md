@@ -109,12 +109,10 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 #### General info
 - All of the model id's are **INT** type and **NOT NULL** defaulting to **AUTO_INCREMENT**
-- Any identifiable fields (_handle_, _uuid_) are **NOT NULL** and **UNIQUE**.
-- Comments have a special field type of **UUID** (**BIGINT**), for which the default is **UUID_SHORT()**
-- The fields *created_at* and *updated_at* fields default to **CURRENT_TIMESTAMP** and *updated_at* is updated in all **UPDATE** operations.
-- Deletion is by default a _soft delete_ where a _deleted_ flag is set.
+- Any identifiable fields (_handle_) are **NOT NULL** and **UNIQUE**.
 
-The database is designed so that the _id_ fields are never passed out from the database and instead the resources are identified by the _handle_ or _uuid_ attributes. Relations are managed on the database side by foreign keys linking the _id_ fields. Any link fields and tables are clearly named an presented in the following database diagram.
+The database is designed so that the _id_ fields are never passed out from the database and instead the resources are identified by _handle_ or _id_ attributes. Relations are managed on the database side by foreign keys linking the _id_ fields. Any link fields and tables are clearly named an presented in the following database diagram.
+Comments and Reviews are produced with stored procedures and are only user for books at the moment. The comments can be linked to anything. Comments without a parent are cleared by an event.
 
 The database schema is available in the repo in the [database module](https://github.com/joniumGit/PWP-BookClub/tree/master/code/database)
 
@@ -127,12 +125,29 @@ The database schema is available in the repo in the [database module](https://gi
   - handle
   - full_name
 - Comment
+  - parent_id (produced by procedure)
+  - parent_type (produced by procedure)
   - content (not enforced on db side)
+  - rolling_id (produced by procedure)
 - Review
   - stars (default 3)
   - title
+  - rolling_id (produced by procedure)
 
 ##### Other
+Reviewing books and commenting on reviews is handled via stored procedures:
+```mysql
+CALL review_book(@book, @user, @stars, @title, @content);
+CALL comment_review(@book, @review_id, @user, @content);
+CALL get_review_comments(@book, @review_id);
+```
+
+Also, procedures for getting books with embedded user information:
+```mysql
+CALL get_user_book(@user, @book);
+CALL get_user_stat_book(@user, @book);
+```
+
 A single trigger is present to automatically update review status:
 ```mysql
 -- Trigger
