@@ -72,7 +72,24 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 ---
 
-Everything implemented is listed in the docs:
+#### Supported Formats
+- request: _application/json_
+- response: _application/vnd.mason+json_
+
+#### Collections
+- Users GET, POST
+- Books GET, POST
+- BooksReviews GET, POST
+- ReviewsComments GET, POST
+- Clubs GET, POST
+
+#### Singular
+- User GET, POST, PUT
+- Book GET, POST, PUT
+- Review GET, PATCH, PUT
+- Comment GET, PATCH, PUT
+
+#### Everything implemented is listed in the docs:
 - [Example server can be found later from this hub link](https://api.jonium.dev/)
 
 ## Resources implementation
