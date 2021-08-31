@@ -77,6 +77,8 @@ You can get a maximum of 1.0 points in this section:
 
 ---
 
+See next section
+
 ### Functional requirements
 
 ---
