@@ -291,13 +291,49 @@ Take a look at the previous sections.
 
 ---
 
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+Screenshots in the previous section
+
+The CLI client can use the "set-user" control to do "authentication" and set a custom header to fill all user fields with their username e.g. review and club creation.
+
+Example CLI output:
+```
+Welcome to BookClub CLI
+No save configuration found
+Input the BookClub Server URL: https://app.jonium.dev/book-club
+Do you want to save the URL (yes/no/y/n): y
+
+Model: https://app.jonium.dev/book-club/
+Properties:
+- message=Welcome To BookClub
+- name=none
+Available controls: 0-bc:books-all, 1-bc:users-all, 2-bc:clubs-all, 3-self, 4-bc:set-user, 5-bc:home, 6-REFRESH 1
+
+Model: https://app.jonium.dev/book-club/users
+Properties:
+- items=4 items
+Show items? (yes/no/y/n): y
+Select item or none: 0-(testuser), 1-(testman), 2-(abcd-user), 3-(abc) 
+Available controls: 0-bc:home, 1-self, 2-add, 3-REFRESH 2
+Model: NewUser
+Properties:
+- username=('string', None)
+- description=('string', None)
+Input username(type: string): user
+Input description(type: string): 
+
+Model: ChangedModel
+Properties:
+- username=user
+- description=None
+Do you want to commit (yes/no/y/n): y
+
+Model: https://app.jonium.dev/book-club/users/user
+Properties:
+- username=user
+Available controls: 0-self, 1-edit, 2-delete, 3-collection, 4-bc:home, 5-REFRESH 
+```
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Docs & Impl|Joni Liljeblad|2-3 Days|  
