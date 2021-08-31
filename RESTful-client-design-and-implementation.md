@@ -112,10 +112,13 @@ You can get a maximum of 2.0 points in this section:
 
 ---
 
+Take a look at the [state diagram](/pic/state_diagram.png), which shows the available link relations and the docs accessible from [hub link](https://api.jonium.dev) show detailed descriptions for them. The purpose of the application is to consume the whole api.
 
+The application is a hypermedia client that consumes the whole API. The UI is crude (a mockup), but it allows the user to efficiently manage the api and all the resource in it. All navigational links are implemented (connecting resources), the client can handle all simple GET controls and some of the most standard editing controls (add, edit, delete). The CLI client can consume all the controls.
 
-:pencil2: *Write here your text*
+#### Use case
 
+The GUI and CLI clients are catered towards managerial use of the api. In the current state they offer an efficient way to consume the api, but the UI needs work.
 
 
 ## Client design
@@ -152,8 +155,28 @@ You can get a maximum of 1.5 points in this section:
 </details>
 
 ---
+#### Entry
+[[/pic/entry.png]]
 
-:pencil2: *Add your diagrams here*
+#### Edit pop-up
+[[/pic/edit_view.png]]
+
+#### Resource view
+[[/pic/resourece_view.png]]
+
+#### Collection view
+[[/pic/collection_view.png]]
+
+The created UI skeleton in the Python client illustrates the possible scenes available in the application.
+
+The Right side of the application would be used for displaying resource (at the moment raw JSON) in a nice format.
+It might be possible to implement some kind of HTML return for the backend to get a nicer view. The left side is used for displaying available controls. The controls view could be made prettier later too. The Controls view on the left is focused on navigational controls (GET) and any resource specific controls are displayed on the right.
+
+Editing is handled by prompting the user for values to non-readOnly fields. This should be changed to a dialog that allows editing all of the properties at the same time.
+
+Navigation is handled by double-clicking the available controls.
+
+The current client implementation only handles simple navigational methods and some standard<i>-ish</i> editing controls (add, edit, delete).
 
 ### Screen workflow
 
@@ -190,7 +213,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Add your diagrams here*
+Take a look at the previous sections.
 
 ## Client implementation
 
